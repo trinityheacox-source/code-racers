@@ -14,7 +14,7 @@ A 3D car racing game you play in your web browser.
 1. Sunny Meadow
 2. Desert Canyon
 3. Snowy Peaks
-4. Neon City
+4. Neon Town
 
 ## Racing with friends
 
